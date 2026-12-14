@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#092e27">
+<title>Daily Photo Finish · Paddock</title>
+<meta name="description" content="Six pixel horses. One race a day. Study their form, pick a winner and challenge a friend. Play for free in your browser.">
+<meta property="og:title" content="Can you pick today's winner? · Paddock">
+<meta property="og:description" content="Six horses, one daily race. Play in your browser.">
+<meta property="og:image" content="https://cengizhanhakan.github.io/paddock-site/press/social.jpg">
+<meta property="og:url" content="https://cengizhanhakan.github.io/paddock-site/daily/">
+<link rel="icon" href="../press/icon_512.png">
+<link rel="preload" href="art/PixelifySans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="daily.css">
+<script src="daily.js" defer></script>
+</head>
+<body>
+<main>
+<header><a class="logo" href="../"><img src="../press/icon_512.png" alt="">Paddock</a>
+<div class="prefs"><button id="sound" aria-pressed="false">Sound off</button><button id="lang">TR</button></div></header>
+<div class="game">
+<div class="track"><canvas id="race" width="480" height="217" role="img" aria-label="Horse race"></canvas>
+<div class="hud"><span id="day"></span><span id="weather"></span></div>
+<div id="calling" hidden></div><div id="progress"></div></div>
+<section id="board" aria-live="polite">
+<div id="choose">
+<h1 id="title">Pick today's winner</h1>
+<p id="hint">One race. One pick. Same field for everyone.</p>
+<div id="entries"></div>
+<p id="tip"></p>
+<button id="go" class="primary" disabled>Loading…</button>
+</div>
+<div id="live" hidden><h1 id="livePick"></h1><p id="liveHint"></p><button id="skip"></button></div>
+<div id="done" hidden>
+<h1 id="headline"></h1><p id="summary"></p>
+<div id="podium"></div>
+<div class="actions"><button id="share" class="primary"></button><button id="again"></button></div>
+<textarea id="fallback" readonly hidden></textarea>
+<p id="tomorrow"></p></div>
+</section></div>
+<footer><a id="store" href="https://apps.apple.com/app/apple-store/id6808928632?pt=129244259&amp;ct=daily_web&amp;mt=8">Get the full game on the App Store ↗</a>
+<small id="local"></small></footer>
+</main>
+</body></html>
